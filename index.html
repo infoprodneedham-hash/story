@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sam &amp; Sweep-7: Sector 4 — The Corner at Dusk</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #f8fafc;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .eyebrow {
+      color: #fbbf24;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      color: #38bdf8;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: #94a3b8;
+      font-size: 1rem;
+      margin-top: 0.25rem;
+    }
+
+    .panel-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .panel-card {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .panel-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      background-color: #0f172a;
+    }
+
+    .panel-caption {
+      padding: 0.75rem 0.9rem;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+    }
+
+    .story-card {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 0.75rem;
+      padding: 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .story-card p {
+      margin-bottom: 1rem;
+      color: #e2e8f0;
+      font-size: 1.05rem;
+    }
+
+    .story-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .choices {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .choice-btn {
+      display: block;
+      text-decoration: none;
+      background-color: #1e293b;
+      border: 2px solid #38bdf8;
+      border-radius: 0.75rem;
+      padding: 1.1rem 1.25rem;
+      text-align: center;
+      color: #f8fafc;
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .choice-btn:hover,
+    .choice-btn:focus-visible {
+      background-color: #0ea5e9;
+      color: #0f172a;
+      border-color: #fbbf24;
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .choice-label {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #fbbf24;
+      margin-bottom: 0.25rem;
+    }
+
+    .choice-btn:hover .choice-label,
+    .choice-btn:focus-visible .choice-label {
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="eyebrow">Page 1 &bull; Sector 4</div>
+      <h1>Sam &amp; Sweep-7: Sector 4</h1>
+      <p class="subtitle">The Corner at Dusk</p>
+    </header>
+
+    <section class="panel-grid" aria-label="Story Panels">
+      <figure class="panel-card">
+        <img src="images/p1-1.jpg" alt="Sam standing on a quiet Sector 4 street corner at dusk" />
+        <figcaption class="panel-caption">Dusk settles over Sector 4, and the streetlamps flicker on.</figcaption>
+      </figure>
+
+      <figure class="panel-card">
+        <img src="images/p1-2.jpg" alt="Sweep-7, a yellow-and-teal janitor bot with pixel sunglasses, singing into a mop handle" />
+        <figcaption class="panel-caption">A dented yellow-and-teal janitor bot belts out a silent solo into his mop.</figcaption>
+      </figure>
+
+      <figure class="panel-card">
+        <img src="images/p1-3.jpg" alt="The fork in the road leading to the abandoned factory and the city park" />
+        <figcaption class="panel-caption">Left: the looming factory. Right: the quiet glow of the city park.</figcaption>
+      </figure>
+    </section>
+
+    <section class="story-card">
+      <p>
+        Moving to Sector 4 felt like landing on another planet—all concrete corners, humming neon, and nobody who knew Sam's name. With a backpack still half-unpacked and the sky turning deep violet, Sam paused at the corner where the sidewalk split in two.
+      </p>
+      <p>
+        That's when the rhythm started. <em>Clank-scrape, clank-scrape.</em> Rolling out of the shadows was a scratched-up yellow-and-teal janitor bot wearing pixel sunglasses on his visor. He spotted Sam, spun his mop like a rockstar mic, and chirped a cheerful greeting.
+      </p>
+      <p>
+        &ldquo;Name's Sweep-7! Looking for adventure, new kid? Pick our stage:&rdquo;
+      </p>
+    </section>
+
+    <nav class="choices" aria-label="Choose your path">
+      <a class="choice-btn" href="2a.html">
+        <span class="choice-label">Left Path</span>
+        Enter the Abandoned Factory
+      </a>
+
+      <a class="choice-btn" href="2b.html">
+        <span class="choice-label">Right Path</span>
+        Head Towards the City Park
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
